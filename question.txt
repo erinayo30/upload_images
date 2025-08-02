@@ -1,0 +1,11 @@
+Please patiently go through the Questions to understand how all is connected before answering.
+
+1, Create a USER model and enter any amount of fields as you wish, this model should have a one to one relationship with KYC model, one to many relationship with POST model.
+
+2, Create a POST model with any fields as you want and make sure you observe the relationship stated in QUESTION 1.
+
+3, Create a KYC model with any fields you like, also observe the relationship stated in QUESTION 1.
+
+4, Authenticate the user in the login controller.
+
+5, Create a middleware for authorization process in your application.
